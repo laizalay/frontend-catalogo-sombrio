@@ -1,6 +1,6 @@
 # Catálogo Sombrio - Aplicativo (Frontend)
 
-> Repositório do **aplicativo**. A API que ele consome está em: `https://github.com/laizalay/catalogo-sombrio-api`
+> Repositório do **aplicativo**. A API que ele consome está em: `https://github.com/laizalay/frontend-catalogo-sombrio`
 
 ---
 
